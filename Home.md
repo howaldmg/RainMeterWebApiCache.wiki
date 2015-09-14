@@ -7,3 +7,5 @@ There are some nuances to the reasoning behind this, but the general idea is tha
 WebParser.dll is a good start, but lets see if we can make it better.
 
 [Architectural Notes](https://github.com/howaldmg/RainMeterWebApiCache/wiki/Architectural-Notes)
+
+[RainMeter C# Plugin API](https://github.com/rainmeter/rainmeter-plugin-sdk/wiki/C%23-plugin-API)
