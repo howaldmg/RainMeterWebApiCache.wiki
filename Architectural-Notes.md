@@ -14,7 +14,7 @@ For example:
 .
 and so on.
 
-MeasureA is the only measure doing any heavy calls to the web.  It likely keeps a cache in memory.  There was some vague mention about it only updating when the web api call returned something different, but it does appear to still hit the website.
+MeasureA is the only measure doing any heavy calls to the web.  It likely only keeps a cache in memory.  There was some vague mention about it only updating when the web api call returned something different, but it does appear to still hit the website every update.
 
 # Target Functionality #
 
